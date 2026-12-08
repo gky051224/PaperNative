@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_root">Library</string>
+    <string name="library_navigation">Library navigation</string>
+    <string name="library_location">Current location</string>
+    <string name="library_directory_subtitle">A little space for your next idea.</string>
+    <string name="library_trash_subtitle">Recycled items stay here until you restore them.</string>
+    <string name="library_search">Search titles in this folder</string>
+    <string name="library_search_trash">Search recycled titles</string>
+    <string name="library_clear_search">Clear search</string>
+    <string name="library_new">New</string>
+    <string name="library_sort_recent">Recently updated</string>
+    <string name="library_sort_name">Name</string>
+    <string name="library_folders_first">Folders first</string>
+    <string name="library_view_grid">Grid view</string>
+    <string name="library_view_list">List view</string>
+    <string name="library_item_count">%1$d items</string>
+    <string name="library_folder_count">%1$d folders · %2$d notebooks</string>
+    <string name="library_notebook_metadata">%1$d pages · %2$s</string>
+    <string name="library_metadata_loading">Page count loading · %1$s</string>
+    <string name="library_folder_item">Folder: %1$s. %2$s</string>
+    <string name="library_notebook_item">Notebook: %1$s. %2$s</string>
+    <string name="library_item_actions">More actions for %1$s</string>
+    <string name="library_change_color">Change folder color</string>
+    <string name="library_folder_color">Folder color</string>
+    <string name="library_color_ink">Ink gray</string>
+    <string name="library_color_blue">Blue</string>
+    <string name="library_color_teal">Teal</string>
+    <string name="library_color_green">Sage green</string>
+    <string name="library_color_amber">Sand amber</string>
+    <string name="library_color_rose">Dusty rose</string>
+    <string name="library_color_purple">Soft purple</string>
+    <string name="library_no_results">No matching titles</string>
+    <string name="library_search_hint">Try a different title. Search only looks in the current folder.</string>
+    <string name="library_empty_hint">Create a notebook or use New to add a folder, import PDFs, or restore a backup. Notes stay on this device.</string>
+    <string name="library_trash_empty_hint">Items you recycle will appear here. You can restore them from their more menu.</string>
+    <string name="library_move_hint">Choose a folder, then select Move here. A folder cannot be moved into itself or its children.</string>
+    <string name="library_parent_folder">Parent folder</string>
+    <string name="library_greeting">Where will you begin today?</string>
+    <string name="library_recent">Recent</string>
+    <string name="library_folders">Folders</string>
+    <string name="library_quick_note">Quick note</string>
+    <string name="library_notebook">Notebook</string>
+    <string name="library_import">Import PDF</string>
+    <string name="library_restore_backup">Restore backup</string>
+    <string name="app_version">Paper Native 0.4.0-alpha04</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notebook_creation_intro">Give your next idea a place to begin.</string>
+    <string name="notebook_creation_title_hint">Use a title you can find later. Up to 200 characters.</string>
+    <string name="notebook_creation_paper_hint">Choose the paper for your first page.</string>
+    <string name="notebook_creation_blank_hint">Open space for sketches and ideas</string>
+    <string name="notebook_creation_ruled_hint">A steady rhythm for handwritten notes</string>
+    <string name="notebook_creation_grid_hint">A little structure for plans and diagrams</string>
+</resources>

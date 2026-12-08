@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notebook_creation_intro">给下一个灵感，找一处落笔的地方。</string>
+    <string name="notebook_creation_title_hint">起一个方便查找的标题，最多 200 个字符。</string>
+    <string name="notebook_creation_paper_hint">选择第一页的纸张样式。</string>
+    <string name="notebook_creation_blank_hint">留白，适合速写与自由构思</string>
+    <string name="notebook_creation_ruled_hint">横线，让手写笔记井然有序</string>
+    <string name="notebook_creation_grid_hint">方格，适合规划与绘图</string>
+</resources>
